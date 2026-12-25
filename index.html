@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111216">
+<meta name="description" content="Lima Portiva — redes de proteção para apartamentos, casas, sacadas e janelas. Peça seu orçamento pelo WhatsApp.">
+<title>Lima Portiva | Redes de Proteção</title>
+<style>
+:root{--bg:#111216;--panel:#191b20;--gold:#c8a45d;--gold-light:#e3c783;--silver:#c8cbd0;--white:#f8f7f3;--muted:#b8b8b5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+header{position:absolute;inset:0 0 auto;z-index:5;border-bottom:1px solid #ffffff20}.nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px}.brand svg{width:53px;height:53px}.brand-name{font-size:19px;line-height:1.1}.brand small{display:block;color:var(--silver);font-size:9px;letter-spacing:3px;font-weight:500;margin-top:5px}
+.links{display:flex;gap:27px;font-size:13px;color:#e3e3e3}.links a:hover{color:var(--gold-light)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;background:var(--gold);color:#171717;border:1px solid var(--gold);border-radius:3px;font-weight:800;font-size:13px;transition:.2s}.btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+.hero{min-height:710px;padding:160px 0 95px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 48%,#72572c55 0,transparent 36%),linear-gradient(110deg,#101115 0%,#191a1e 65%,#24252a 100%)}
+.hero:after{content:"";position:absolute;right:-145px;top:145px;width:560px;height:560px;border:1px solid #c8a45d45;border-radius:50%;box-shadow:0 0 0 38px #c8a45d0c,0 0 0 80px #c8a45d08}
+.hero-content{position:relative;z-index:1;max-width:660px}.eyebrow{color:var(--gold-light);font-size:11px;font-weight:800;letter-spacing:3px}
+h1{font-size:clamp(39px,6vw,68px);line-height:1.06;letter-spacing:-2px;margin:20px 0}.hero p{font-size:17px;color:#d0d0ce;max-width:550px;margin:0 0 30px}.hero strong{color:var(--gold-light)}
+.hero-points{display:flex;gap:20px;flex-wrap:wrap;margin-top:34px;color:#d7d7d4;font-size:12px}.hero-points span:before{content:"✓";color:var(--gold);font-weight:bold;margin-right:8px}
+section{padding:88px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head h2,h2{font-size:clamp(29px,4vw,43px);line-height:1.15;margin:12px 0;color:var(--white)}.section-head p,.muted{color:var(--muted)}
+.services{background:#17191e}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#202228;border:1px solid #ffffff12;padding:27px;border-radius:5px}.service .symbol{font-size:27px;color:var(--gold)}.service h3{margin:12px 0 7px;font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px}
+.gallery-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}.photo{position:relative;overflow:hidden;border-radius:5px;background:#222;min-height:240px;grid-column:span 2}.photo.tall{grid-row:span 2}.photo.wide{grid-column:span 4}.photo img{width:100%;height:100%;min-height:240px;object-fit:cover;display:block;transition:transform .45s}.photo:hover img{transform:scale(1.045)}.photo figcaption{position:absolute;inset:auto 0 0;padding:36px 16px 14px;background:linear-gradient(transparent,#000b);font-size:13px;font-weight:700}
+.benefits{background:#191b20}.benefit-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.benefit-grid img{width:100%;height:430px;object-fit:cover;border-radius:5px}.benefit-list{padding:0;list-style:none}.benefit-list li{padding:13px 0;border-bottom:1px solid #ffffff18;color:#dededb}.benefit-list li:before{content:"◆";font-size:10px;color:var(--gold);margin-right:12px}
+.video-section{background:#14161a}.video-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}.video-grid video{width:100%;max-height:440px;background:#000;border-radius:5px}
+.cta{background:linear-gradient(110deg,#29251d,#17191e);text-align:center}.cta p{color:var(--muted);max-width:590px;margin:0 auto 25px}
+footer{padding:30px 0;border-top:1px solid #ffffff18;color:#aeb0b4;font-size:12px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:20;width:62px;height:62px;border-radius:50%;background:#20c766;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 25px #0008;transition:.2s}.whatsapp-float:hover{transform:scale(1.08)}.whatsapp-float svg{width:32px;height:32px;fill:white}.wa-label{position:fixed;right:96px;bottom:37px;background:#fff;color:#222;padding:8px 12px;border-radius:4px;font-size:12px;font-weight:700;box-shadow:0 4px 15px #0004;z-index:19}
+@media(max-width:760px){.links{display:none}.nav{height:76px}.brand-name{font-size:16px}.hero{min-height:650px;padding-top:145px}.hero:after{right:-360px;opacity:.55}.service-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr}.photo,.photo.wide{grid-column:span 1}.photo.tall{grid-row:span 1}.photo img{height:230px}.benefit-grid,.video-grid{grid-template-columns:1fr}.benefit-grid img{height:290px}section{padding:68px 0}.wa-label{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#inicio" aria-label="Lima Portiva - início">
+   <svg viewBox="0 0 64 64" role="img" aria-label="Logo Lima Portiva">
+    <path d="M8 48V16h7v25h18v7H8Z" fill="#c8a45d"/>
+    <path d="M26 16h7v32h-7zM39 16h7v32h-7z" fill="#c8cbd0"/>
+    <path d="M8 12h48v3H8zM49 16h7v32h-7z" fill="#c8a45d"/>
+    <path d="M8 53h48v3H8z" fill="#c8cbd0"/>
+   </svg>
+   <span class="brand-name">LIMA PORTIVA<small>REDES DE PROTEÇÃO</small></span>
+  </a>
+  <nav class="links"><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#sobre">Por que escolher</a><a href="#contato">Contato</a></nav>
+  <a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento" target="_blank" rel="noopener">Fazer orçamento</a>
+ </div>
+</header>
+<main>
+ <section class="hero" id="inicio">
+  <div class="container"><div class="hero-content">
+   <span class="eyebrow">SEGURANÇA • CUIDADO • TRANQUILIDADE</span>
+   <h1>Proteção para quem faz da sua casa um <strong>lar.</strong></h1>
+   <p>Redes de proteção para apartamentos e casas. Mais tranquilidade para sua família e segurança para crianças e pets aproveitarem cada espaço.</p>
+   <a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento" target="_blank" rel="noopener">Solicitar orçamento pelo WhatsApp</a>
+   <div class="hero-points"><span>Apartamentos</span><span>Casas</span><span>Janelas e sacadas</span><span>Proteção para pets</span></div>
+  </div></div>
+ </section>
+ <section class="services" id="servicos">
+  <div class="container"><div class="section-head"><span class="eyebrow">NOSSAS SOLUÇÕES</span><h2>Proteção para diferentes ambientes</h2><p>Instalação de redes para ajudar a tornar os espaços da sua casa mais seguros.</p></div>
+   <div class="service-grid">
+    <article class="service"><div class="symbol">⌂</div><h3>Sacadas e varandas</h3><p>Mais segurança para aproveitar a varanda e a vista com tranquilidade.</p></article>
+    <article class="service"><div class="symbol">▤</div><h3>Janelas</h3><p>Uma solução de proteção para janelas de apartamentos e casas.</p></article>
+    <article class="service"><div class="symbol">♡</div><h3>Crianças e pets</h3><p>Ajude a proteger quem você ama e permita que os pets aproveitem os ambientes.</p></article>
+   </div>
+  </div>
+ </section>
+ <section id="galeria">
+  <div class="container"><div class="section-head"><span class="eyebrow">GALERIA</span><h2>Veja exemplos de ambientes protegidos</h2><p>Imagens de referência para mostrar aplicações de redes de proteção.</p></div>
+   <div class="gallery-grid">
+    <figure class="photo tall"><img src="assets/pets-protegidos.jpg" alt="Gato e cachorro em varanda com rede de proteção" loading="lazy"><figcaption>Proteção para pets</figcaption></figure>
+    <figure class="photo wide"><img src="assets/rede-sacada.jpg" alt="Sacada de apartamento com rede de proteção" loading="lazy"><figcaption>Redes para sacadas</figcaption></figure>
+    <figure class="photo"><img src="assets/gato-janela.jpg" alt="Gato próximo a janela com rede de proteção" loading="lazy"><figcaption>Segurança nas janelas</figcaption></figure>
+    <figure class="photo"><img src="assets/familia-protecao.jpg" alt="Família aproveitando ambiente protegido por rede" loading="lazy"><figcaption>Mais tranquilidade para a família</figcaption></figure>
+    <figure class="photo wide"><img src="assets/rede-sacada-pets.jpg" alt="Rede de proteção instalada em varanda residencial" loading="lazy"><figcaption>Proteção em ambientes residenciais</figcaption></figure>
+   </div>
+  </div>
+ </section>
+ <section class="benefits" id="sobre">
+  <div class="container benefit-grid">
+   <img src="assets/familia-protecao.jpg" alt="Família em varanda com rede de proteção" loading="lazy">
+   <div><span class="eyebrow">LIMA PORTIVA</span><h2>Seu espaço mais protegido. Sua rotina mais tranquila.</h2><p class="muted">Cada ambiente tem suas particularidades. Converse com a gente para avaliar o espaço e solicitar um orçamento.</p>
+    <ul class="benefit-list"><li>Atendimento para casas e apartamentos</li><li>Soluções para janelas e sacadas</li><li>Proteção pensada para crianças e animais</li><li>Orçamento rápido pelo WhatsApp</li></ul>
+    <a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento" target="_blank" rel="noopener">Fale com a Lima Portiva</a>
+   </div>
+  </div>
+ </section>
+ 
+    <section class="video-section" id="video">
+      <div class="container video-grid">
+        <div>
+          <span class="eyebrow">VEJA NOSSO TRABALHO</span>
+          <h2>Proteção que faz parte da sua rotina.</h2>
+          <p>Confira o vídeo e conheça melhor as possibilidades de instalação de redes de proteção.</p>
+        </div>
+        <video controls playsinline preload="metadata" poster="assets/rede-sacada.jpg">
+          <source src="assets/apresentacao.mp4" type="video/mp4">
+          Seu navegador não consegue reproduzir este vídeo.
+        </video>
+      </div>
+    </section>
+
+ <section class="cta" id="contato"><div class="container"><span class="eyebrow">FALE COM A GENTE</span><h2>Vamos proteger seu espaço?</h2><p>Entre em contato pelo WhatsApp e solicite seu orçamento. Nossa equipe pode orientar você sobre a solução ideal para seu ambiente.</p><a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento" target="_blank" rel="noopener">Quero fazer meu orçamento</a></div></section>
+</main>
+<footer><div class="container footer-row"><span>© <span id="year"></span> Lima Portiva — Redes de Proteção</span><span>Segurança e tranquilidade para sua família.</span></div></footer>
+<a class="wa-label" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento" target="_blank" rel="noopener">Faça seu orçamento</a>
+<a class="whatsapp-float" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento" target="_blank" rel="noopener" aria-label="Abrir WhatsApp para fazer orçamento">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 3.1 23.8L1 31l7.4-1.9A15.1 15.1 0 1 0 16 .8Zm0 27.5c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.4 1.1 1.2-4.3-.3-.5A12.4 12.4 0 1 1 16 28.3Zm6.8-9.3c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.7c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.7.9.3 1.8.2 2.4.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.1-.3-.2-.7-.4Z"/></svg>
+</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
