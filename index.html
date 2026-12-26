@@ -30,6 +30,13 @@
     .eyebrow{color:var(--green2);font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
     h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.16}h1{font-size:clamp(38px,5vw,62px);margin:18px 0}h1 em{font-style:normal;color:var(--green2)}
     .hero p{max-width:590px;color:var(--muted);font-size:17px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    /* Alinhamento dos textos: margens uniformes e última linha natural à esquerda. */
+    .hero p,.section-head p,.about-copy p,.contact-panel p{
+      text-align:justify;
+      text-align-last:left;
+      text-justify:inter-word;
+      hyphens:auto;
+    }
     .hero-logo{background:linear-gradient(145deg,#102b4b,#061329);border:1px solid #267b83;border-radius:18px;padding:13px;box-shadow:0 25px 70px #0007;overflow:hidden}
     .hero-logo img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:10px}
     section{padding:78px 0}.section-head{max-width:700px;margin-bottom:34px}.section-head h2{font-size:clamp(28px,4vw,40px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
