@@ -31,11 +31,13 @@
     h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.16}h1{font-size:clamp(38px,5vw,62px);margin:18px 0}h1 em{font-style:normal;color:var(--green2)}
     .hero p{max-width:590px;color:var(--muted);font-size:17px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
     /* Alinhamento dos textos: margens uniformes e última linha natural à esquerda. */
-    .hero p,.section-head p,.about-copy p,.contact-panel p{
+    .hero p,.section-head p,.about-copy p,.contact-panel p,.card p{
       text-align:justify;
       text-align-last:left;
       text-justify:inter-word;
-      hyphens:auto;
+      hyphens:none;
+      overflow-wrap:normal;
+      word-break:normal;
     }
     .hero-logo{background:linear-gradient(145deg,#102b4b,#061329);border:1px solid #267b83;border-radius:18px;padding:13px;box-shadow:0 25px 70px #0007;overflow:hidden}
     .hero-logo img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:10px}
@@ -86,18 +88,23 @@
       .section-head{margin-bottom:24px}
       .section-head h2{font-size:27px;line-height:1.2}
       .section-head p,.about-copy p,.contact-panel p{font-size:14px;line-height:1.65}
-      /* Evita hifenização e cortes no meio das palavras em telas estreitas. */
+      /* Mantém as duas margens alinhadas sem dividir palavras com hífen. */
       .hero p,.section-head p,.about-copy p,.contact-panel p,.card p{
         hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:normal;
-        text-align:left;text-align-last:auto;
+        text-align:justify;text-align-last:left;text-justify:inter-word;
       }
-      .cards,.gallery{grid-template-columns:1fr;gap:13px}
+      .cards{grid-template-columns:1fr;gap:13px}
+      .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
       .card{padding:21px}
       .card h3{font-size:17px}
-      .photo,.photo img{min-height:225px}
+      .photo{min-height:0;aspect-ratio:4/3;border-radius:10px}
+      .photo img{min-height:0;height:100%;aspect-ratio:4/3}
+      .photo span{left:7px;right:7px;bottom:7px;padding:6px 7px;font-size:10px;line-height:1.25}
       .video-wrap{padding:8px;margin-top:20px}
       .contact-panel{padding:22px}
       .contact-panel .btn{width:100%;margin:5px 0}
+      .video-wrap video{max-height:360px}
+      .pill{padding:7px 10px}
       .pill-row{gap:8px}.pill{font-size:11px}
       .footer-inner{flex-direction:column;gap:7px}
       .whatsapp,.email-fab{width:54px;height:54px;bottom:14px}
@@ -123,32 +130,32 @@
 <section class="hero" id="inicio"><div class="container hero-grid">
   <div><div class="eyebrow">Segurança para quem você ama</div>
     <h1>Proteção para seu lar.<br><em>Tranquilidade para sua família.</em></h1>
-    <p>A Lima Fortiva oferece soluções em redes de proteção para apartamentos, casas, sacadas e janelas. Mais segurança para crianças, famílias e animais de estimação, com atenção a cada detalhe.</p>
+    <p>A Lima Fortiva instala redes de proteção em casas e apartamentos, incluindo janelas, varandas e sacadas. Nosso objetivo é trazer mais segurança para crianças, famílias e animais de estimação, com cuidado em cada etapa do serviço.</p>
     <div class="actions"><a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento">Peça seu orçamento →</a><a class="btn outline" href="#servicos">Conheça os serviços</a></div>
   </div>
   <div class="hero-logo"><img src="assets/logo-lima-fortiva.jpg" alt="Logo oficial Lima Fortiva — Segurança para quem você ama"></div>
 </div></section>
 
 <section id="servicos"><div class="container">
-  <div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Segurança em diferentes espaços</h2><p>Soluções em redes de proteção para os ambientes mais importantes da sua casa.</p></div>
+  <div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Segurança em diferentes espaços</h2><p>Redes de proteção pensadas para trazer mais segurança aos espaços da sua casa.</p></div>
   <div class="cards">
-    <article class="card"><div class="icon">⌂</div><h3>Redes para janelas e sacadas</h3><p>Proteção para janelas, varandas, sacadas e outros vãos de apartamentos e residências.</p></article>
-    <article class="card"><div class="icon">♡</div><h3>Proteção para crianças e famílias</h3><p>Mais tranquilidade para famílias que desejam reduzir riscos em áreas elevadas e aberturas.</p></article>
-    <article class="card"><div class="icon">🐾</div><h3>Segurança para pets</h3><p>Redes e soluções para ajudar a manter cães e gatos seguros dentro de casa.</p></article>
+    <article class="card"><div class="icon">⌂</div><h3>Redes para janelas e sacadas</h3><p>Instalação de redes em janelas, varandas, sacadas e outros espaços de casas e apartamentos.</p></article>
+    <article class="card"><div class="icon">♡</div><h3>Proteção para crianças e famílias</h3><p>Uma proteção a mais para famílias que querem mais tranquilidade perto de janelas, sacadas e áreas elevadas.</p></article>
+    <article class="card"><div class="icon">🐾</div><h3>Segurança para pets</h3><p>Redes de proteção que ajudam a manter cães e gatos seguros em janelas e varandas.</p></article>
   </div>
 </div></section>
 
 <section class="about" id="sobre"><div class="container about-grid">
   <div class="about-mark"><img src="assets/logo-lima-fortiva.jpg" alt="Identidade visual oficial Lima Fortiva"></div>
   <div class="about-copy"><div class="eyebrow">Quem somos</div><h2>Proteção e cuidado em cada instalação.</h2>
-    <p>A Lima Fortiva nasceu com o propósito de levar mais proteção e tranquilidade para casas e apartamentos. Nosso compromisso é atender cada cliente com seriedade, atenção e respeito ao ambiente.</p>
-    <p>Queremos ajudar você a aproveitar seus espaços com mais segurança, protegendo quem faz parte da sua família — inclusive seus animais de estimação.</p>
+    <p>A Lima Fortiva tem como propósito oferecer mais proteção e tranquilidade para casas e apartamentos. Trabalhamos com seriedade, atenção aos detalhes e respeito ao espaço de cada cliente.</p>
+    <p>Queremos que você aproveite cada ambiente com mais confiança, cuidando de quem faz parte da sua família, inclusive dos seus animais de estimação.</p>
     <div class="pill-row"><span class="pill">Atendimento próximo</span><span class="pill">Compromisso</span><span class="pill">Proteção para sua família</span></div>
   </div>
 </div></section>
 
 <section id="galeria"><div class="container">
-  <div class="section-head"><div class="eyebrow">Veja nosso trabalho</div><h2>Proteção que combina com seu espaço</h2><p>Confira exemplos de redes de proteção em sacadas, janelas e ambientes com crianças e animais.</p></div>
+  <div class="section-head"><div class="eyebrow">Veja nosso trabalho</div><h2>Proteção que combina com seu espaço</h2><p>Veja exemplos de aplicações de redes de proteção em sacadas, janelas e espaços usados por famílias e animais de estimação.</p></div>
   <div class="gallery">
     <div class="photo"><img loading="lazy" src="assets/rede-sacada.jpg" alt="Sacada de apartamento com rede de proteção instalada"><span>Redes para sacadas</span></div>
     <div class="photo"><img loading="lazy" src="assets/gato-janela.jpg" alt="Gato próximo à janela protegida com rede"><span>Segurança para gatos</span></div>
@@ -162,9 +169,9 @@
 
 
 <section id="contato"><div class="container">
-  <div class="section-head"><div class="eyebrow">Fale com a gente</div><h2>Vamos conversar sobre sua proteção?</h2><p>Entre em contato para tirar dúvidas ou solicitar seu orçamento. Nossa equipe vai conversar com você pelo WhatsApp.</p></div>
+  <div class="section-head"><div class="eyebrow">Fale com a gente</div><h2>Vamos conversar sobre sua proteção?</h2><p>Fale com a gente para esclarecer suas dúvidas e pedir um orçamento. Será um prazer entender sua necessidade e orientar você pelo WhatsApp.</p></div>
   <div class="contact-grid">
-    <div class="contact-panel"><h3>Solicite um orçamento</h3><p>Envie uma mensagem para começar seu atendimento e explicar onde deseja instalar a rede de proteção.</p><a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento">WhatsApp — pedir orçamento</a><a class="btn outline" href="mailto:redesdeprotecao2027@gmail.com?subject=Or%C3%A7amento%20-%20Lima%20Fortiva">E-mail — enviar mensagem</a></div>
+    <div class="contact-panel"><h3>Solicite um orçamento</h3><p>Conte para nós onde deseja instalar a rede de proteção. Assim, podemos entender melhor o que você precisa e iniciar seu atendimento.</p><a class="btn" href="https://wa.me/5592984946098?text=Quero%20fazer%20meu%20or%C3%A7amento">WhatsApp — pedir orçamento</a><a class="btn outline" href="mailto:redesdeprotecao2027@gmail.com?subject=Or%C3%A7amento%20-%20Lima%20Fortiva">E-mail — enviar mensagem</a></div>
     <div class="contact-panel"><h3>Acompanhe a Lima Fortiva</h3><p>Em breve, você poderá acompanhar novidades, serviços e trabalhos realizados em nossas redes sociais.</p><div class="actions"><a class="btn outline" href="https://instagram.com/SEU_PERFIL" target="_blank" rel="noopener">Instagram</a><a class="btn outline" href="https://facebook.com/SUA_PAGINA" target="_blank" rel="noopener">Facebook</a><a class="btn outline" href="https://tiktok.com/@SEU_PERFIL" target="_blank" rel="noopener">TikTok</a></div></div>
   </div>
 </div></section>
