@@ -54,8 +54,60 @@
     .whatsapp{right:22px;background:#16c978;border-color:#a0ffd0}.whatsapp:hover{transform:translateY(-4px) scale(1.04);background:#0eaf67}
     .email-fab{right:98px;background:#2587d8;border-color:#a8d9ff}.email-fab:hover{transform:translateY(-4px) scale(1.04);background:#176fb8}
     .whatsapp svg{width:34px;height:34px;fill:currentColor}.email-fab svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-    @media(max-width:850px){.navlinks{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:58px 0}.hero-logo{max-width:600px}.cards,.gallery{grid-template-columns:1fr 1fr}}
-    @media(max-width:560px){.container{width:min(var(--max),calc(100% - 28px))}nav{min-height:66px}.brand img{width:48px;height:42px}.brand span{font-size:14px}.nav-cta{display:none}.cards,.gallery{grid-template-columns:1fr}.photo,.photo img{min-height:235px}section{padding:58px 0}.hero p{font-size:15px}.whatsapp,.email-fab{width:58px;height:58px;bottom:16px}.whatsapp{right:16px}.email-fab{right:84px}}
+    /* Ajustes responsivos: preservam o layout desktop e reorganizam telas menores. */
+    @media(max-width:850px){
+      .container{width:min(var(--max),calc(100% - 36px))}
+      nav{min-height:auto;padding:12px 0;flex-wrap:wrap;gap:10px 16px}
+      .navlinks{display:flex;order:3;width:100%;gap:20px;overflow-x:auto;white-space:nowrap;padding:4px 0 7px;font-size:12px;scrollbar-width:none}
+      .navlinks::-webkit-scrollbar{display:none}
+      .nav-cta{margin-left:auto}
+      .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+      .hero{padding:54px 0 50px}
+      .hero-grid>div:first-child{max-width:680px}
+      .hero-logo{max-width:600px;width:100%;margin:auto}
+      .about-mark{max-width:560px;margin:auto;width:100%}
+      .cards,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .contact-panel{min-width:0}
+    }
+    @media(max-width:560px){
+      .container{width:calc(100% - 32px)}
+      nav{gap:8px 12px;padding:10px 0}
+      .brand{gap:8px}.brand img{width:43px;height:39px}.brand span{font-size:13px}.brand small{font-size:8px}
+      .nav-cta{display:none}
+      .navlinks{gap:18px;font-size:12px}
+      .hero{padding:42px 0 40px}
+      h1{font-size:clamp(32px,9vw,43px);line-height:1.13;margin:14px 0}
+      .eyebrow{font-size:10px;letter-spacing:.18em}
+      .hero p{font-size:15px;line-height:1.65;margin-bottom:22px}
+      .actions{gap:10px}
+      .actions .btn{flex:1 1 100%;width:100%}
+      .hero-logo{padding:9px;border-radius:13px}
+      section{padding:48px 0}
+      .section-head{margin-bottom:24px}
+      .section-head h2{font-size:27px;line-height:1.2}
+      .section-head p,.about-copy p,.contact-panel p{font-size:14px;line-height:1.65}
+      /* Evita hifenização e cortes no meio das palavras em telas estreitas. */
+      .hero p,.section-head p,.about-copy p,.contact-panel p,.card p{
+        hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:normal;
+        text-align:left;text-align-last:auto;
+      }
+      .cards,.gallery{grid-template-columns:1fr;gap:13px}
+      .card{padding:21px}
+      .card h3{font-size:17px}
+      .photo,.photo img{min-height:225px}
+      .video-wrap{padding:8px;margin-top:20px}
+      .contact-panel{padding:22px}
+      .contact-panel .btn{width:100%;margin:5px 0}
+      .pill-row{gap:8px}.pill{font-size:11px}
+      .footer-inner{flex-direction:column;gap:7px}
+      .whatsapp,.email-fab{width:54px;height:54px;bottom:14px}
+      .whatsapp{right:14px}.email-fab{right:78px}
+      .whatsapp svg{width:29px;height:29px}.email-fab svg{width:26px;height:26px}
+    }
+    @media(min-width:561px) and (max-width:850px){
+      .hero h1{font-size:clamp(40px,6vw,54px)}
+      .contact-panel .btn{margin:4px 5px 4px 0}
+    }
   </style>
 </head>
 <body>
